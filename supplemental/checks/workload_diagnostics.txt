@@ -1,0 +1,20 @@
+Kernel choice: Spearman rho with exact and two-decimal timing ratios, then held-out hits
+  pairs per retained event: 0.869305, 0.881098, 9/10
+  pair-weighted bucket size: 0.857147, 0.868902, 9/10
+  pairs per contributing bucket: 0.881463, 0.868902, 10/10
+  Always enumerate: 8/10
+  pairs per retained event vs. pair-weighted bucket size: 0.987805
+  pairs per retained event vs. pairs per contributing bucket: 0.914634
+  pair-weighted bucket size vs. pairs per contributing bucket: 0.926829
+Relay-diagonal error (%), relative to exact variance
+  all: under/exact/over [0, 1, 14], range +0.000000 (MathOverflowA2Q, 60 s) to +39.323707 (CollegeMsg, 86400 s)
+  contrast: under/exact/over [9, 1, 5], range -3.301496 (CollegeMsg, 86400 s) to +3.704884 (EmailEU, 86400 s)
+  odd: under/exact/over [0, 1, 14], range +0.000000 (MathOverflowA2Q, 60 s) to +12.884217 (BitcoinOTC, 86400 s)
+Synthetic rings: CSR/Python matrix peak allocation
+  shared: 5 workloads, 6.1792 to 62.1591
+  disjoint: 5 workloads, 0.7731 to 0.9918
+Inspection budget, exact and marginal cutoff gaps (variance times 12), replacements
+  CollegeMsg: 20, 39, 10, 1
+  EmailEU: 154, 8, 1, 4
+  BitcoinOTC: 1, 113, 99, 0
+  BitcoinAlpha: 9, 9, 10, 0

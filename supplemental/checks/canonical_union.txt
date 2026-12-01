@@ -1,0 +1,8 @@
+Design / configurations / labelled event orders
+Oracle records: 56 / 41,388
+Covariance records: 7,457 / 4,976,781
+Oracle classes: 45 / 41,358
+Covariance classes: 513 / 836,870
+Shared classes: 30 / 17,280
+Union of classes: 528 / 860,948
+Union by number of events: [(0, 1), (1, 1), (2, 6), (3, 21), (4, 72), (5, 199), (6, 89), (7, 137), (8, 2)]

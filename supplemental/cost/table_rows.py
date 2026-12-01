@@ -29,7 +29,7 @@ def run(folder, table):
     elif table=="batch":
         for r in rows("batch_summary"):
             data=[trace(r["trace"]), "Python" if r["method"]=="matrix" else "CSR"]
-            data += [f"{float(r[f]):,.2f}" for f in ("build_ms","enum_query_ms","query_us")]
+            data += [f"{float(r[f]):,.2f}" for f in ("build_ms","query_us")]
             data += [r["enumerate_cross"], r["cache_cross"]]
             data += [f"{float(r[f]):,.2f}" for f in ("enumerate_eval_factor","enumerate_factor","cache_factor")]
             data += [f'{100*float(r["build_share"]):.1f}']

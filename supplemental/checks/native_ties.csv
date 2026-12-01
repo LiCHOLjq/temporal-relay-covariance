@@ -1,0 +1,6 @@
+trace,strictly_earlier,strictly_later,native_ties,hours,events,eligible_pairs,tie_forward,tie_backward,reverse_order,native_half_credit_x2
+CollegeMsg,13613,16779,9,32,7597,30401,13618,13617,16783,27235
+Email EU,4104,4284,0,32,8425,8388,4104,4104,4284,8208
+Bitcoin OTC,479,330,0,32,1236,809,479,479,330,958
+Bitcoin Alpha,0,0,4636,32,3114,4636,3225,1411,1411,4636
+MathOverflow,36,27,0,32,485,63,36,36,27,72
