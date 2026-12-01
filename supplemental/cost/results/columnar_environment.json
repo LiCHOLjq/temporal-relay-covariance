@@ -1,0 +1,7 @@
+{
+  "cpu": 0,
+  "pyarrow": "19.0.1",
+  "duckdb": "1.2.2",
+  "code_sha256": "20f9eb840916b1dadfcd074f6bdca22d6cf3cb7e2ab9da234fae03163045ed74",
+  "shared_code_sha256": "5ce560e776f4fa35ea242bb46f47648de1feea72aa4fd1f9c1e3186f47a4e672"
+}

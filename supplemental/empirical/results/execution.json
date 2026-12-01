@@ -1,0 +1,13 @@
+{
+  "os": "Linux",
+  "python": "Python 3.12.3",
+  "affinity_count": 1,
+  "start_utc": "2026-12-01T11:54:24.407704+00:00",
+  "end_utc": "2026-12-01T11:54:26.393299+00:00",
+  "outputs_sha256": {
+    "all_logs.csv": "446a1800e594ac03b12641d3eabfaac35d00447ae402d6f9e891342a8f3a0a07",
+    "changed_hours.csv": "45ae1175ebbe3df0d51ac3e97c76ebfaf02132a4e933c9b5449306bc937aa568",
+    "decision_margins.csv": "b6ef21ec2644bc2bab70d5e84949692deb38e9cae6545b336f0590cdc45bafaa"
+  },
+  "script_sha256": "12363d4d4704bba3fb4f91e04848e9d7c3c42d28d0bacc7ab51ba36f8a3f0943"
+}

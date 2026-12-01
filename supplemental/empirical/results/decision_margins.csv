@@ -1,0 +1,6 @@
+dataset,eligible,budget,swaps,exact_boundary12,next12,approx_boundary12,approx_next12,optimum12,net_loss12,loss_in_set_pct
+CollegeMsg,198,20,1,2832,2793,2676,2666,436218,187,5.0
+EmailEU,1537,154,4,1423,1415,1372,1371,550038,284,2.5974025974025974
+BitcoinOTC,6,1,0,124,11,108,9,124,0,0.0
+BitcoinAlpha,84,9,0,57,48,57,47,2577,0,0.0
+MathOverflowA2Q,0,0,0,,,,,0,0,

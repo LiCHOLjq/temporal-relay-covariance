@@ -1,0 +1,91 @@
+{
+  "density": {
+    "60": {
+      "positive_buckets": 3929,
+      "attain": 680,
+      "largest_attaining_n": 2,
+      "attaining_sizes": {
+        "2": 680
+      },
+      "max_m": 617,
+      "max_density": "10/3",
+      "ratio_of_separate_maxima": 0.23243246638896764
+    },
+    "3600": {
+      "positive_buckets": 9142,
+      "attain": 171,
+      "largest_attaining_n": 2,
+      "attaining_sizes": {
+        "2": 171
+      },
+      "max_m": 2926,
+      "max_density": "2405/141",
+      "ratio_of_separate_maxima": 0.5461594273940453
+    },
+    "86400": {
+      "positive_buckets": 4679,
+      "attain": 5,
+      "largest_attaining_n": 2,
+      "attaining_sizes": {
+        "2": 5
+      },
+      "max_m": 40781,
+      "max_density": "4581/211",
+      "ratio_of_separate_maxima": 0.18621279909383573
+    }
+  },
+  "spearman_attainment_vs_occupancy": -0.9964028776978417,
+  "overlapping_original_fixture_entries": [
+    "empty",
+    "single",
+    "path",
+    "reverse_only",
+    "directed_triangle",
+    "multiplicity",
+    "random-1",
+    "random-3",
+    "random-4",
+    "random-5",
+    "random-7",
+    "random-9",
+    "random-10",
+    "random-11",
+    "random-14",
+    "random-15",
+    "random-16",
+    "random-17",
+    "random-19",
+    "random-20",
+    "random-21",
+    "random-22",
+    "random-23",
+    "random-25",
+    "random-27",
+    "random-28",
+    "random-29",
+    "random-30",
+    "random-31",
+    "random-32",
+    "random-34",
+    "random-36",
+    "random-37",
+    "random-38",
+    "random-39",
+    "random-41",
+    "random-42",
+    "random-43",
+    "random-47"
+  ],
+  "decreases_by_negative_arc_and_imbalance_terms": {
+    "EmailEU": {
+      "(True, True)": 184,
+      "(False, True)": 300,
+      "(True, False)": 5
+    },
+    "BitcoinAlpha": {
+      "(True, True)": 49,
+      "(True, False)": 32,
+      "(False, True)": 7
+    }
+  }
+}

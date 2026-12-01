@@ -1,12 +1,11 @@
 # Temporal relay covariance
 
-Code and data summaries for computing the covariance of two-hop relay counts when timestamps conceal event order.
+Code and derived statistics for computing the covariance of two-hop relay counts in timestamped contact logs.
 
-- [Original experiments and data sources](artifact/README.md)
-- [Timestamp and relay statistics](analysis/experiments/structure/README.md)
-- [Variance bounds and concentration](analysis/experiments/diagnostics/README.md)
-- [Hourly query benchmarks](analysis/experiments/timing/README.md)
-- [Hourly and daily comparisons](analysis/experiments/daily/README.md)
-- [Figure scripts and plots](analysis/figures)
+- [Data sources and original experiments](artifact/README.md)
+- [Structural statistics](analysis/experiments/structure/README.md) and [timing protocols](analysis/experiments/timing/README.md)
+- [Window selection](revision/application/README.md) and [matrix representation costs](revision/performance/README.md)
+- [Ordering assumptions, cross-hour counts and complete tables](supplemental/empirical/README.md)
+- [Equal-output timing comparisons](supplemental/cost/README.md) and [external temporal motif counts](supplemental/motif/README.md)
 
-Run `python artifact/prepare_inputs.py` to download the five original logs from Stanford SNAP and verify their checksums. Source logs are distributed by their providers. The code and derived statistics are public for inspection. The rights holder has not granted an open licence.
+The raw logs are available from their original providers. The repository includes retrieval instructions, input checksums and measured outputs. The rights holder makes the research code and derived statistics available for inspection and has not granted an open licence. See the individual study instructions for software dependencies and reproduction commands.

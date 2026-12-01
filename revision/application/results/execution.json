@@ -1,0 +1,22 @@
+{
+  "worker": "designated experiment server",
+  "python": "3.12.3",
+  "os": "Linux",
+  "machine": "x86_64",
+  "cpu_affinity_count": 1,
+  "started_utc": "2026-11-26T15:39:47.919048+00:00",
+  "ended_utc": "2026-11-26T15:39:50.780116+00:00",
+  "protocol_recorded_before_first_budget_run": true,
+  "randomization": "none; deterministic exact calculations",
+  "archive_reference_checks_enabled": true,
+  "sha256": {
+    "parity_census.py": "60476615617c8aa3c1548f4ef05cec24c24ca2f2435cd70cc2a0641b4b145119",
+    "select_hours.py": "8bc1c3973b387496878cb1b883bb38f2f853cb934dbacc46141423220c612de2",
+    "sender_groups.py": "69c886136285114f09eac505a92cf2646d821764014f7c330042f8932bac4850",
+    "selection_protocol.md": "0b9a57547df8f74938b7738358f024723f068fd05be5b96b92b1a22517387bc3",
+    "results/sender_time_sensitivity.json": "ef4766c03c1e64ec8e57b4c7c1306c97b659e5ecfea577971516708e08877ad7",
+    "results/all_window_rankings.csv": "41216fd390a6da56395799973dd09b792110da9ed06b774e1d5a21f8894868c8",
+    "results/budget_summary.csv": "9220706fec5a7ec751a28e66e68da7f53c0cbb3451bbddeb1e39cedcff6a06bf",
+    "results/budget_windows.csv": "4d2e33ced58b93d128f57ac9c03e68467c71268f8f9080e880fc1ce3dd2696a0"
+  }
+}

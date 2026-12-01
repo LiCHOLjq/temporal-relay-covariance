@@ -1,0 +1,11 @@
+4 vertices, 0 event copies: maximum m = 0
+4 vertices, 1 event copies: maximum m = 0
+4 vertices, 2 event copies: maximum m = 1
+4 vertices, 3 event copies: maximum m = 3
+4 vertices, 4 event copies: maximum m = 5
+4 vertices, 5 event copies: maximum m = 8
+3 vertices, 6 event copies: maximum m = 12
+3 vertices, 7 event copies: maximum m = 16
+Single-bucket checks: 7,457 inputs, 4,976,781 labelled orders.
+Two-bucket checks: 30 inputs, 20,300 joint labelled orders.
+All exact integer comparisons passed.

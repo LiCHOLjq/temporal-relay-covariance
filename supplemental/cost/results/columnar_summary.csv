@@ -1,0 +1,11 @@
+trace,method,build_ms,eval_ms,total_ms
+CollegeMsg,duckdb_arrow,27.218172,19.295951,46.514123
+CollegeMsg,index,0.0,28.281663,28.281663
+EmailEU,duckdb_arrow,73.7874065,38.36537,112.6883435
+EmailEU,index,0.0,93.0718425,93.0718425
+BitcoinOTC,duckdb_arrow,13.3233125,3.6488435,16.981963
+BitcoinOTC,index,0.0,13.373224,13.373224
+BitcoinAlpha,duckdb_arrow,10.537870999999999,4.1112915,14.628406
+BitcoinAlpha,index,0.0,8.819493,8.819493
+MathOverflow,duckdb_arrow,28.0676445,5.9440135000000005,34.0222845
+MathOverflow,index,0.0,36.615314,36.615314

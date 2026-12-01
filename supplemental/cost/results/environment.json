@@ -1,0 +1,24 @@
+{
+  "cpu": 0,
+  "allowed_cpus": 72,
+  "python": "3.12.3",
+  "linux": "6.17.0-1033-oem",
+  "processor": "Intel(R) Xeon(R) w9-3475X",
+  "numpy": "2.2.6",
+  "scipy": "1.15.3",
+  "duckdb": "1.2.2",
+  "networkx": "3.4.2",
+  "threads": {
+    "OPENBLAS_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1"
+  },
+  "seed": 5917,
+  "code": {
+    "compare.py": "5ce560e776f4fa35ea242bb46f47648de1feea72aa4fd1f9c1e3186f47a4e672",
+    "groups.py": "bc6c8bb91bfec7b84aae0f1063b5535e889294e819210a967b24b993046e0d16",
+    "scaling.py": "51dfae74dc2e07b62dcfa275a04df4ab79efa1032afc6e0cca06555be8193477"
+  },
+  "elapsed_s": 573.1846268620011,
+  "runnable_wait_s": 0.290619504
+}

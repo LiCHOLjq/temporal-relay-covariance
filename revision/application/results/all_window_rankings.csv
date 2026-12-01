@@ -1,0 +1,7 @@
+width_s,set,windows,coupled,window_pairs,concordant,discordant,exact_tie_only,approximate_tie_only,both_tied,tau_b
+60,all_eligible,63,41,1953,1275,13,10,333,322,0.870022534105111
+60,published_sample,32,16,496,274,1,0,114,107,0.8346828676811174
+3600,all_eligible,654,455,213531,210551,2162,235,298,285,0.9784462930903738
+3600,published_sample,32,16,496,487,7,1,0,1,0.9706779481670449
+86400,all_eligible,165,151,13530,13442,85,2,1,0,0.9873230594021969
+86400,published_sample,30,16,435,435,0,0,0,0,1.0

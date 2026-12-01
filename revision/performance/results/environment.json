@@ -1,0 +1,37 @@
+{
+  "python": "3.12.3",
+  "numpy": "2.2.6",
+  "scipy": "1.15.3",
+  "os": "Linux",
+  "kernel": "6.17.0-1033-oem",
+  "architecture": "x86_64",
+  "cpu_model": "Intel(R) Xeon(R) w9-3475X",
+  "allowed_cpus": 72,
+  "worker_cpu": 0,
+  "warmups": 1,
+  "trials": 8,
+  "queries_per_weight": 8,
+  "seed": 83521,
+  "thread_limits": {
+    "OPENBLAS_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1"
+  },
+  "files": {
+    "CollegeMsg.txt.gz": "50ae2d98ed3bad9ddb18dbd495a89e5e10cfb8f7e86932827db29fc41b41f9fa",
+    "email-Eu-core-temporal.txt.gz": "f6cc93249978e59d1aba111b55ea10ec553917419a3be1210012b5db3580efa6",
+    "soc-sign-bitcoinotc.csv.gz": "6424ac981dad3a019f697fc1b9fcd85c19d8d9f039797758e9ffb6fea100c373",
+    "soc-sign-bitcoinalpha.csv.gz": "3a178611b9c2f39c9a0dc75936f28557317f1733319b49da4838232b3757cd76",
+    "sx-mathoverflow-a2q.txt.gz": "1e160dcd3e685f7467f4869451899bae0299016080ae994895a900b57812ca78"
+  },
+  "code": {
+    "scaling.py": "51dfae74dc2e07b62dcfa275a04df4ab79efa1032afc6e0cca06555be8193477",
+    "groups.py": "bc6c8bb91bfec7b84aae0f1063b5535e889294e819210a967b24b993046e0d16",
+    "benchmark.py": "b0c351238506aadb16dec443d248b5a6f9b92a72d5243f9f8c8ce397e63eaa09"
+  },
+  "elapsed_seconds": 87.63324810400081,
+  "runnable_wait_seconds": 0.161475251,
+  "sibling_busy_ticks": {
+    "36": 1
+  }
+}

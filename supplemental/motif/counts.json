@@ -1,0 +1,68 @@
+{
+  "jar_sha256": "e59b69cb37efd758ca5eed8ee599f66663dcd2befca0c69cd4ecfbbc6e958733",
+  "fixtures": {
+    "chain": {
+      "orders": 6,
+      "relay_coordinates": 4
+    },
+    "cycle": {
+      "orders": 6,
+      "relay_coordinates": 3
+    },
+    "fan": {
+      "orders": 24,
+      "relay_coordinates": 5
+    },
+    "parallel and reverse": {
+      "orders": 720,
+      "relay_coordinates": 4
+    }
+  },
+  "observed": {
+    "CollegeMsg": {
+      "hours": 32,
+      "events": 7597,
+      "eligible_pairs": 30401,
+      "tie_forward": 13618,
+      "tie_backward": 13617,
+      "reverse_order": 16783,
+      "native_half_credit_x2": 27235
+    },
+    "Email EU": {
+      "hours": 32,
+      "events": 8425,
+      "eligible_pairs": 8388,
+      "tie_forward": 4104,
+      "tie_backward": 4104,
+      "reverse_order": 4284,
+      "native_half_credit_x2": 8208
+    },
+    "Bitcoin OTC": {
+      "hours": 32,
+      "events": 1236,
+      "eligible_pairs": 809,
+      "tie_forward": 479,
+      "tie_backward": 479,
+      "reverse_order": 330,
+      "native_half_credit_x2": 958
+    },
+    "Bitcoin Alpha": {
+      "hours": 32,
+      "events": 3114,
+      "eligible_pairs": 4636,
+      "tie_forward": 3225,
+      "tie_backward": 1411,
+      "reverse_order": 1411,
+      "native_half_credit_x2": 4636
+    },
+    "MathOverflow": {
+      "hours": 32,
+      "events": 485,
+      "eligible_pairs": 63,
+      "tie_forward": 36,
+      "tie_backward": 36,
+      "reverse_order": 27,
+      "native_half_credit_x2": 72
+    }
+  }
+}
